@@ -1,17 +1,17 @@
 # How do i install nxaclan's ubuntu apt packages repo to my sources.list file?
 ## Just Run The Following Commands To Install it!!!
-\n\n
+<br>
 sudo apt update
-\n\n
+<br>
 sudo apt install git curl wget
-\n\n
+<br>
 sudo bash -c "$(curl -fsSL https://pacstall.dev/q/install || wget -q https://pacstall.dev/q/install -O -)"
-\n\n
+<br>
 wget -O - https://raw.githubusercontent.com/wildflower0424/LSRJammy/main/scripts/LSRAddJammy.sh | bash
-\n\n
+<br>
 sudo nala update
-\n\n
+<br>
 ### if you wan to update with apt, Run This Command:
-\n\n
+<br>
 sudo apt update
-\n\n
+<br>
